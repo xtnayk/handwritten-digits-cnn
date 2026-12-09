@@ -32,6 +32,3 @@ Try a small translation stress test using the fixed test images (shift one pixel
 
 Local dependencies: NumPy, scikit-learn, and threadpoolctl (a scikit-learn dependency).
 
-## Credits
-
-This portfolio implementation was prepared with AI assistance. It uses the handwritten digits dataset distributed by scikit-learn.
